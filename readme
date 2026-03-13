@@ -1,0 +1,21 @@
+# Rest360Agent
+
+O **Rest360Agent** é um instalador desenvolvido para coleta de dados analíticos do sistema **Rest360Analytics**.  
+Ele foi projetado para rodar em segundo plano, garantindo que informações relevantes sejam capturadas de forma segura e eficiente.
+
+## Funcionalidades
+- Coleta automática de métricas de uso e desempenho.
+- Integração com o painel **Rest360Analytics**.
+- Instalação simples e rápida.
+- Operação silenciosa, sem interferir na experiência do usuário.
+
+## Instalação
+O instalador do **Rest360Agent** será disponibilizado na seção de **Releases** deste repositório.  
+Após o download, basta executar o arquivo `.exe` e seguir as instruções na tela.
+
+## Objetivo
+O agente foi criado para fornecer dados confiáveis que apoiam análises estratégicas, ajudando empresas a entender melhor seus processos e otimizar resultados.
+
+---
+
+> ⚠️ **Nota:** Este repositório contém apenas documentação inicial. O instalador será publicado como *asset* em futuras releases.
